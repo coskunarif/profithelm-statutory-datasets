@@ -1,0 +1,509 @@
+{
+  "schema_version": "1.0.0",
+  "property_id": "profithelm",
+  "brand_name": "ProfitHelm",
+  "canonical_base": "https://profithelm.com",
+  "benchmarks_url": "https://profithelm.com/benchmarks/",
+  "title": "2026 Corporate Tax, Section 179 & SaaS Runway Statistics Hub",
+  "description": "Download verified 2026 statutory benchmarks, primary citations, and JSON/CSV datasets published by ProfitHelm.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "updated_at": "2026-12-01",
+  "record_count": 29,
+  "citable_statistics": [
+    {
+      "id": "stat-scorp-fica-shield",
+      "metric_label": "S-Corp $220k Profit Reasonable Salary FICA Shield",
+      "headline_stat": "In 2026, an S-Corporation earning $220,000 in net operating profit ($203,170 Schedule SE base) that pays a $95,000 reasonable officer salary saves $14,235 annually in federal FICA self-employment taxes under IRC Section 1366 and IRS Form 1120-S.",
+      "verified_value": "$14,235/yr FICA savings",
+      "statutory_authority": "IRC Section 1401, IRC Section 3121, IRS Form 1120-S",
+      "canonical_calculator_url": "https://profithelm.com/tools/s-corp-reasonable-salary-tax-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "stat-sec179-equipment-cap",
+      "metric_label": "2026 IRC Section 179 Equipment Expensing Cap",
+      "headline_stat": "For tax year 2026, businesses can immediately expense up to $2,560,000 in qualifying equipment under IRC Section 179(b)(1), with dollar-for-dollar phase-out beginning at $4,090,000 and heavy SUVs capped at $32,000 under IRC Section 179(b)(5)(A) plus 100% bonus depreciation under P.L. 119-21 Section 70301.",
+      "verified_value": "$2,560,000 cap ($4,090,000 phaseout)",
+      "statutory_authority": "IRC Section 179(b)(1), IRC Section 280F(d)(7), IRS Form 4562",
+      "canonical_calculator_url": "https://profithelm.com/tools/section-179-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "stat-1031-boot-deferral",
+      "metric_label": "IRC Section 1031 Identification & Closing Deadlines",
+      "headline_stat": "Under IRC Section 1031(a) and IRS Form 8824, real estate exchangers must identify replacement property within 45 calendar days and close within 180 calendar days while reinvesting 100% of net proceeds and debt to defer 20% capital gains and 25% Section 1250 recapture.",
+      "verified_value": "45-day ID / 180-day close",
+      "statutory_authority": "IRC Section 1031(a), IRC Section 1250, IRS Form 8824",
+      "canonical_calculator_url": "https://profithelm.com/tools/section-1031-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-crypto-tax-calculator",
+      "metric_label": "Crypto Tax Liability & Capital Gains Calculator 2027",
+      "headline_stat": "$6,200 short-term tax + $7,800 long-term capital gains tax + $2,100 staking tax = $16,100 total Form 1099-DA tax",
+      "verified_value": "$16,100",
+      "statutory_authority": "IRC Section 1012 and IRS Form 1099-DA Broker Regulations",
+      "canonical_calculator_url": "https://profithelm.com/tools/crypto-tax-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-saas-runway-calculator",
+      "metric_label": "SaaS Cash Runway & Net Burn Rate Calculator Engine",
+      "headline_stat": "$1,200,000 liquid cash / ($65,000 gross burn minus $19,372.62 compounded MRR) = 26.3 months Zero Cash Date runway",
+      "verified_value": "26.3 months",
+      "statutory_authority": "GAAP ASC 205-40 / IRC Section 174 Software Capitalization Framework",
+      "canonical_calculator_url": "https://profithelm.com/tools/saas-runway-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-tcja-sunset-capital-gains",
+      "metric_label": "TCJA Sunset Capital Gains & NIIT Tax Simulator 2027",
+      "headline_stat": "15% federal LTCG on $100,000 + $1,900 Section 1411 NIIT + $13,300 CA tax = $30,200 total tax (30.2% effective rate)",
+      "verified_value": "$30,200",
+      "statutory_authority": "IRC Section 1(h) and Section 1411 NIIT (P.L. 115-97)",
+      "canonical_calculator_url": "https://profithelm.com/tools/tcja-sunset-capital-gains/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-section-179-calculator",
+      "metric_label": "Section 179 Equipment & Software Deduction Calculator",
+      "headline_stat": "$125,000 qualifying equipment * 100% business use * 35% marginal tax rate = $43,750 Year-1 cash tax reduction (under $2,560,000 statutory cap)",
+      "verified_value": "$43,750",
+      "statutory_authority": "IRC Section 179 and Section 168(k) MACRS",
+      "canonical_calculator_url": "https://profithelm.com/tools/section-179-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-treasury-yield-calculator",
+      "metric_label": "Treasury Bill Yield vs HYSA Tax-Equivalent Yield Calculator",
+      "headline_stat": "$250,000 in 4.80% T-Bills (6.13% CA TEY under 31 U.S.C. 3124) vs 4.25% HYSA = $3,212 annual after-tax cash advantage",
+      "verified_value": "$3,212",
+      "statutory_authority": "31 U.S.C. Section 3124 and IRC Section 1",
+      "canonical_calculator_url": "https://profithelm.com/tools/treasury-yield-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-section-1031-calculator",
+      "metric_label": "Section 1031 Exchange & Capital Gains Tax Calculator",
+      "headline_stat": "$130,000 federal LTCG + $62,500 Section 1250 recapture (25%) + $100,000 NIIT/state tax = $292,500 total tax deferred",
+      "verified_value": "$292,500",
+      "statutory_authority": "IRC Section 1031(a)(3) and Section 1250 Recapture Rules",
+      "canonical_calculator_url": "https://profithelm.com/tools/section-1031-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-crypto-tax-form-1099-da-mandatory-reporting",
+      "metric_label": "IRS Form 1099-DA Crypto Broker Tax & Basis Calculator",
+      "headline_stat": "$50,000 Form 1099-DA gross proceeds minus $30,000 verified cost basis = $20,000 net taxable gain ($7,000 tax at 35% vs $17,500 unadjusted)",
+      "verified_value": "$7,000",
+      "statutory_authority": "IRC Section 1012 and IRS Form 1099-DA Broker Regulations",
+      "canonical_calculator_url": "https://profithelm.com/tools/crypto-tax-form-1099-da-mandatory-reporting/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-s-corp-reasonable-salary-tax-calculator",
+      "metric_label": "S-Corp Reasonable Salary & Self-Employment Tax Calculator",
+      "headline_stat": "On $220,000 S-Corp net income ($203,170 Schedule SE base) vs $95,000 W-2 salary, OASDI caps at the $184,500 2026 wage base ($11,098.00 OASDI savings + $3,136.93 Medicare savings = $14,235 annual FICA tax savings under IRC Section 1366)",
+      "verified_value": "$14,235",
+      "statutory_authority": "IRC Title 26 Statutory Schedules",
+      "canonical_calculator_url": "https://profithelm.com/tools/s-corp-reasonable-salary-tax-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-section-301-tariff-landed-cost-calculator",
+      "metric_label": "Section 301 Tariff & Import Landed Cost Calculator",
+      "headline_stat": "$120,000 FOB customs value + $34,200 (28.5% combined HTSUS & Section 301 duty) + $6,766 ($6,000 freight + $528.40 MPF + $237.50 HMF) = $160,966 total landed cost",
+      "verified_value": "$160,966",
+      "statutory_authority": "IRC Title 26 Statutory Schedules",
+      "canonical_calculator_url": "https://profithelm.com/tools/section-301-tariff-landed-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-r-and-d-tax-credit-section-174-amortization-calculator",
+      "metric_label": "R&D Tax Credit (Section 41) & Section 174 Amortization Calculator",
+      "headline_stat": "($800,000 current domestic QRE minus 50% of $500,000 3-year average) * 14% IRC Section 41(c)(4) ASC rate = $77,000 R&D tax credit",
+      "verified_value": "$77,000",
+      "statutory_authority": "IRC Title 26 Statutory Schedules",
+      "canonical_calculator_url": "https://profithelm.com/tools/r-and-d-tax-credit-section-174-amortization-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-capital-gains-calculator",
+      "metric_label": "Capital Gains Calculator 2026 (IRC Rules)",
+      "headline_stat": "$100,000 long-term capital gain at 15% LTCG + 3.8% Section 1411 NIIT above $200,000 MAGI threshold = $16,900 federal tax",
+      "verified_value": "$16,900",
+      "statutory_authority": "IRC Section 1(h) and Section 1411 NIIT (P.L. 115-97)",
+      "canonical_calculator_url": "https://profithelm.com/tools/capital-gains-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-corporate-amt-camt-book-income-minimum-tax-calculator",
+      "metric_label": "Corporate AMT CAMT Book Income Calculator",
+      "headline_stat": "AFSI 1,200,000,000 at 15 percent tentative CAMT minus 145,000,000 regular tax yields 35,000,000.0 net CAMT liability",
+      "verified_value": "35,000,000",
+      "statutory_authority": "IRC Title 26 Statutory Schedules",
+      "canonical_calculator_url": "https://profithelm.com/tools/corporate-amt-camt-book-income-minimum-tax-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-irs-interest-calculator",
+      "metric_label": "IRS Interest Calculator 2026 (IRC Rules)",
+      "headline_stat": "$25,000 unpaid federal tax principal over 90 days at the 7.0% IRC Section 6621 underpayment rate = $431.51 accrued statutory IRS interest",
+      "verified_value": "$431.51",
+      "statutory_authority": "IRC Section 6621 Underpayment Interest and IRC Section 6651 Failure-to-Pay Rules",
+      "canonical_calculator_url": "https://profithelm.com/tools/irs-interest-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-irs-tax-brackets",
+      "metric_label": "Projected 2027 Tax Brackets Calculator",
+      "headline_stat": "$18,734 federal income tax on $125,000 single income under OBBBA P.L. 119-21 permanent 10%-37% brackets ($16,100 2026 standard deduction)",
+      "verified_value": "$18,734",
+      "statutory_authority": "IRC Section 1 and IRS Rev. Proc. Schedules (P.L. 115-97)",
+      "canonical_calculator_url": "https://profithelm.com/tools/irs-tax-brackets/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-section-199a-qbi-phaseout-wage-limit-calculator",
+      "metric_label": "Section 199A QBI Phaseout Wage Limit Calculator",
+      "headline_stat": "$600,000 QBI capped by 50% of $200,000 W-2 wages ($100,000 deduction) at a 37% marginal rate = $37,000.00 IRC Section 199A federal tax savings",
+      "verified_value": "$37,000",
+      "statutory_authority": "IRC Section 199A Qualified Business Income Deduction and W-2 Wage Limit Rules",
+      "canonical_calculator_url": "https://profithelm.com/tools/section-199a-qbi-phaseout-wage-limit-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-section-280g-golden-parachute-excise-tax-safe-harbor-calculator",
+      "metric_label": "Section 280G Golden Parachute Excise Calculator",
+      "headline_stat": "Executive with $550,000.00 five-year average W-2 base amount (3x safe harbor threshold = $1,650,000.00) receiving $2,100,000.00 in change-in-control parachute payments triggers $1,550,000.00 in excess parachute payments ($2,100,000 minus $550,000 base amount) and a 20% IRC Section 4999 excise tax of $310,000.00.",
+      "verified_value": "$310,000",
+      "statutory_authority": "IRC Title 26 Statutory Schedules",
+      "canonical_calculator_url": "https://profithelm.com/tools/section-280g-golden-parachute-excise-tax-safe-harbor-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-bonus-depreciation-pct-2026",
+      "metric_label": "Bonus Depreciation Pct 2026",
+      "headline_stat": "Bonus Depreciation Pct 2026 is verified at 100% for 2026 under P.L. 119-21 Section 70301 (amending 26 U.S.C. 168(k)).",
+      "verified_value": "100%",
+      "statutory_authority": "P.L. 119-21 Section 70301 (amending 26 U.S.C. 168(k))",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-oasdi-wage-base-2026",
+      "metric_label": "Oasdi Wage Base 2026",
+      "headline_stat": "Oasdi Wage Base 2026 is verified at $184,500 for 2026 under SSA 2026 Social Security Contribution and Benefit Base.",
+      "verified_value": "$184,500",
+      "statutory_authority": "SSA 2026 Social Security Contribution and Benefit Base",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-qsbs-asset-ceiling-post-obbba",
+      "metric_label": "Qsbs Asset Ceiling Post Obbba",
+      "headline_stat": "Qsbs Asset Ceiling Post Obbba is verified at $75,000,000 for 2026 under P.L. 119-21 Section 70431 (amending 26 U.S.C. 1202(d)(1)).",
+      "verified_value": "$75,000,000",
+      "statutory_authority": "P.L. 119-21 Section 70431 (amending 26 U.S.C. 1202(d)(1))",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-qsbs-exclusion-cap-post-obbba",
+      "metric_label": "Qsbs Exclusion Cap Post Obbba",
+      "headline_stat": "Qsbs Exclusion Cap Post Obbba is verified at $15,000,000 for 2026 under P.L. 119-21 Section 70431 (amending 26 U.S.C. 1202(b)(1)).",
+      "verified_value": "$15,000,000",
+      "statutory_authority": "P.L. 119-21 Section 70431 (amending 26 U.S.C. 1202(b)(1))",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-section-179-cap-2026",
+      "metric_label": "Section 179 Cap 2026",
+      "headline_stat": "Section 179 Cap 2026 is verified at $2,560,000 for 2026 under IRS Rev. Proc. 2025-32 Section 4.24.",
+      "verified_value": "$2,560,000",
+      "statutory_authority": "IRS Rev. Proc. 2025-32 Section 4.24",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-section-179-heavy-suv-cap-2026",
+      "metric_label": "Section 179 Heavy Suv Cap 2026",
+      "headline_stat": "Section 179 Heavy Suv Cap 2026 is verified at $32,000 for 2026 under IRS Rev. Proc. 2025-32 Section 4.24.",
+      "verified_value": "$32,000",
+      "statutory_authority": "IRS Rev. Proc. 2025-32 Section 4.24",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-section-179-phaseout-2026",
+      "metric_label": "Section 179 Phaseout 2026",
+      "headline_stat": "Section 179 Phaseout 2026 is verified at $4,090,000 for 2026 under IRS Rev. Proc. 2025-32 Section 4.24.",
+      "verified_value": "$4,090,000",
+      "statutory_authority": "IRS Rev. Proc. 2025-32 Section 4.24",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-section-199a-qbi-deduction-pct",
+      "metric_label": "Section 199A Qbi Deduction Pct",
+      "headline_stat": "Section 199A Qbi Deduction Pct is verified at 20% for 2026 under P.L. 119-21 Section 70105 / 26 U.S.C. 199A(a).",
+      "verified_value": "20%",
+      "statutory_authority": "P.L. 119-21 Section 70105 / 26 U.S.C. 199A(a)",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-section-41-asc-rate",
+      "metric_label": "Section 41 Asc Rate",
+      "headline_stat": "Section 41 Asc Rate is verified at 14% for 2026 under 26 U.S.C. 41(c)(4)(A) (Alternative Simplified Credit).",
+      "verified_value": "14%",
+      "statutory_authority": "26 U.S.C. 41(c)(4)(A) (Alternative Simplified Credit)",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-standard-deduction-2026-hoh",
+      "metric_label": "Standard Deduction 2026 Hoh",
+      "headline_stat": "Standard Deduction 2026 Hoh is verified at $24,150 for 2026 under IRS Rev. Proc. 2025-32 Section 4.14.",
+      "verified_value": "$24,150",
+      "statutory_authority": "IRS Rev. Proc. 2025-32 Section 4.14",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "updated_year": 2026
+    }
+  ],
+  "rows": [
+    {
+      "id": "stat-scorp-fica-shield",
+      "metric_label": "S-Corp $220k Profit Reasonable Salary FICA Shield",
+      "verified_value": "$14,235/yr FICA savings",
+      "statutory_authority": "IRC Section 1401, IRC Section 3121, IRS Form 1120-S",
+      "canonical_calculator_url": "https://profithelm.com/tools/s-corp-reasonable-salary-tax-calculator/",
+      "headline_stat": "In 2026, an S-Corporation earning $220,000 in net operating profit ($203,170 Schedule SE base) that pays a $95,000 reasonable officer salary saves $14,235 annually in federal FICA self-employment taxes under IRC Section 1366 and IRS Form 1120-S."
+    },
+    {
+      "id": "stat-sec179-equipment-cap",
+      "metric_label": "2026 IRC Section 179 Equipment Expensing Cap",
+      "verified_value": "$2,560,000 cap ($4,090,000 phaseout)",
+      "statutory_authority": "IRC Section 179(b)(1), IRC Section 280F(d)(7), IRS Form 4562",
+      "canonical_calculator_url": "https://profithelm.com/tools/section-179-calculator/",
+      "headline_stat": "For tax year 2026, businesses can immediately expense up to $2,560,000 in qualifying equipment under IRC Section 179(b)(1), with dollar-for-dollar phase-out beginning at $4,090,000 and heavy SUVs capped at $32,000 under IRC Section 179(b)(5)(A) plus 100% bonus depreciation under P.L. 119-21 Section 70301."
+    },
+    {
+      "id": "stat-1031-boot-deferral",
+      "metric_label": "IRC Section 1031 Identification & Closing Deadlines",
+      "verified_value": "45-day ID / 180-day close",
+      "statutory_authority": "IRC Section 1031(a), IRC Section 1250, IRS Form 8824",
+      "canonical_calculator_url": "https://profithelm.com/tools/section-1031-calculator/",
+      "headline_stat": "Under IRC Section 1031(a) and IRS Form 8824, real estate exchangers must identify replacement property within 45 calendar days and close within 180 calendar days while reinvesting 100% of net proceeds and debt to defer 20% capital gains and 25% Section 1250 recapture."
+    },
+    {
+      "id": "tool-crypto-tax-calculator",
+      "metric_label": "Crypto Tax Liability & Capital Gains Calculator 2027",
+      "verified_value": "$16,100",
+      "statutory_authority": "IRC Section 1012 and IRS Form 1099-DA Broker Regulations",
+      "canonical_calculator_url": "https://profithelm.com/tools/crypto-tax-calculator/",
+      "headline_stat": "$6,200 short-term tax + $7,800 long-term capital gains tax + $2,100 staking tax = $16,100 total Form 1099-DA tax"
+    },
+    {
+      "id": "tool-saas-runway-calculator",
+      "metric_label": "SaaS Cash Runway & Net Burn Rate Calculator Engine",
+      "verified_value": "26.3 months",
+      "statutory_authority": "GAAP ASC 205-40 / IRC Section 174 Software Capitalization Framework",
+      "canonical_calculator_url": "https://profithelm.com/tools/saas-runway-calculator/",
+      "headline_stat": "$1,200,000 liquid cash / ($65,000 gross burn minus $19,372.62 compounded MRR) = 26.3 months Zero Cash Date runway"
+    },
+    {
+      "id": "tool-tcja-sunset-capital-gains",
+      "metric_label": "TCJA Sunset Capital Gains & NIIT Tax Simulator 2027",
+      "verified_value": "$30,200",
+      "statutory_authority": "IRC Section 1(h) and Section 1411 NIIT (P.L. 115-97)",
+      "canonical_calculator_url": "https://profithelm.com/tools/tcja-sunset-capital-gains/",
+      "headline_stat": "15% federal LTCG on $100,000 + $1,900 Section 1411 NIIT + $13,300 CA tax = $30,200 total tax (30.2% effective rate)"
+    },
+    {
+      "id": "tool-section-179-calculator",
+      "metric_label": "Section 179 Equipment & Software Deduction Calculator",
+      "verified_value": "$43,750",
+      "statutory_authority": "IRC Section 179 and Section 168(k) MACRS",
+      "canonical_calculator_url": "https://profithelm.com/tools/section-179-calculator/",
+      "headline_stat": "$125,000 qualifying equipment * 100% business use * 35% marginal tax rate = $43,750 Year-1 cash tax reduction (under $2,560,000 statutory cap)"
+    },
+    {
+      "id": "tool-treasury-yield-calculator",
+      "metric_label": "Treasury Bill Yield vs HYSA Tax-Equivalent Yield Calculator",
+      "verified_value": "$3,212",
+      "statutory_authority": "31 U.S.C. Section 3124 and IRC Section 1",
+      "canonical_calculator_url": "https://profithelm.com/tools/treasury-yield-calculator/",
+      "headline_stat": "$250,000 in 4.80% T-Bills (6.13% CA TEY under 31 U.S.C. 3124) vs 4.25% HYSA = $3,212 annual after-tax cash advantage"
+    },
+    {
+      "id": "tool-section-1031-calculator",
+      "metric_label": "Section 1031 Exchange & Capital Gains Tax Calculator",
+      "verified_value": "$292,500",
+      "statutory_authority": "IRC Section 1031(a)(3) and Section 1250 Recapture Rules",
+      "canonical_calculator_url": "https://profithelm.com/tools/section-1031-calculator/",
+      "headline_stat": "$130,000 federal LTCG + $62,500 Section 1250 recapture (25%) + $100,000 NIIT/state tax = $292,500 total tax deferred"
+    },
+    {
+      "id": "tool-crypto-tax-form-1099-da-mandatory-reporting",
+      "metric_label": "IRS Form 1099-DA Crypto Broker Tax & Basis Calculator",
+      "verified_value": "$7,000",
+      "statutory_authority": "IRC Section 1012 and IRS Form 1099-DA Broker Regulations",
+      "canonical_calculator_url": "https://profithelm.com/tools/crypto-tax-form-1099-da-mandatory-reporting/",
+      "headline_stat": "$50,000 Form 1099-DA gross proceeds minus $30,000 verified cost basis = $20,000 net taxable gain ($7,000 tax at 35% vs $17,500 unadjusted)"
+    },
+    {
+      "id": "tool-s-corp-reasonable-salary-tax-calculator",
+      "metric_label": "S-Corp Reasonable Salary & Self-Employment Tax Calculator",
+      "verified_value": "$14,235",
+      "statutory_authority": "IRC Title 26 Statutory Schedules",
+      "canonical_calculator_url": "https://profithelm.com/tools/s-corp-reasonable-salary-tax-calculator/",
+      "headline_stat": "On $220,000 S-Corp net income ($203,170 Schedule SE base) vs $95,000 W-2 salary, OASDI caps at the $184,500 2026 wage base ($11,098.00 OASDI savings + $3,136.93 Medicare savings = $14,235 annual FICA tax savings under IRC Section 1366)"
+    },
+    {
+      "id": "tool-section-301-tariff-landed-cost-calculator",
+      "metric_label": "Section 301 Tariff & Import Landed Cost Calculator",
+      "verified_value": "$160,966",
+      "statutory_authority": "IRC Title 26 Statutory Schedules",
+      "canonical_calculator_url": "https://profithelm.com/tools/section-301-tariff-landed-cost-calculator/",
+      "headline_stat": "$120,000 FOB customs value + $34,200 (28.5% combined HTSUS & Section 301 duty) + $6,766 ($6,000 freight + $528.40 MPF + $237.50 HMF) = $160,966 total landed cost"
+    },
+    {
+      "id": "tool-r-and-d-tax-credit-section-174-amortization-calculator",
+      "metric_label": "R&D Tax Credit (Section 41) & Section 174 Amortization Calculator",
+      "verified_value": "$77,000",
+      "statutory_authority": "IRC Title 26 Statutory Schedules",
+      "canonical_calculator_url": "https://profithelm.com/tools/r-and-d-tax-credit-section-174-amortization-calculator/",
+      "headline_stat": "($800,000 current domestic QRE minus 50% of $500,000 3-year average) * 14% IRC Section 41(c)(4) ASC rate = $77,000 R&D tax credit"
+    },
+    {
+      "id": "tool-capital-gains-calculator",
+      "metric_label": "Capital Gains Calculator 2026 (IRC Rules)",
+      "verified_value": "$16,900",
+      "statutory_authority": "IRC Section 1(h) and Section 1411 NIIT (P.L. 115-97)",
+      "canonical_calculator_url": "https://profithelm.com/tools/capital-gains-calculator/",
+      "headline_stat": "$100,000 long-term capital gain at 15% LTCG + 3.8% Section 1411 NIIT above $200,000 MAGI threshold = $16,900 federal tax"
+    },
+    {
+      "id": "tool-corporate-amt-camt-book-income-minimum-tax-calculator",
+      "metric_label": "Corporate AMT CAMT Book Income Calculator",
+      "verified_value": "35,000,000",
+      "statutory_authority": "IRC Title 26 Statutory Schedules",
+      "canonical_calculator_url": "https://profithelm.com/tools/corporate-amt-camt-book-income-minimum-tax-calculator/",
+      "headline_stat": "AFSI 1,200,000,000 at 15 percent tentative CAMT minus 145,000,000 regular tax yields 35,000,000.0 net CAMT liability"
+    },
+    {
+      "id": "tool-irs-interest-calculator",
+      "metric_label": "IRS Interest Calculator 2026 (IRC Rules)",
+      "verified_value": "$431.51",
+      "statutory_authority": "IRC Section 6621 Underpayment Interest and IRC Section 6651 Failure-to-Pay Rules",
+      "canonical_calculator_url": "https://profithelm.com/tools/irs-interest-calculator/",
+      "headline_stat": "$25,000 unpaid federal tax principal over 90 days at the 7.0% IRC Section 6621 underpayment rate = $431.51 accrued statutory IRS interest"
+    },
+    {
+      "id": "tool-irs-tax-brackets",
+      "metric_label": "Projected 2027 Tax Brackets Calculator",
+      "verified_value": "$18,734",
+      "statutory_authority": "IRC Section 1 and IRS Rev. Proc. Schedules (P.L. 115-97)",
+      "canonical_calculator_url": "https://profithelm.com/tools/irs-tax-brackets/",
+      "headline_stat": "$18,734 federal income tax on $125,000 single income under OBBBA P.L. 119-21 permanent 10%-37% brackets ($16,100 2026 standard deduction)"
+    },
+    {
+      "id": "tool-section-199a-qbi-phaseout-wage-limit-calculator",
+      "metric_label": "Section 199A QBI Phaseout Wage Limit Calculator",
+      "verified_value": "$37,000",
+      "statutory_authority": "IRC Section 199A Qualified Business Income Deduction and W-2 Wage Limit Rules",
+      "canonical_calculator_url": "https://profithelm.com/tools/section-199a-qbi-phaseout-wage-limit-calculator/",
+      "headline_stat": "$600,000 QBI capped by 50% of $200,000 W-2 wages ($100,000 deduction) at a 37% marginal rate = $37,000.00 IRC Section 199A federal tax savings"
+    },
+    {
+      "id": "tool-section-280g-golden-parachute-excise-tax-safe-harbor-calculator",
+      "metric_label": "Section 280G Golden Parachute Excise Calculator",
+      "verified_value": "$310,000",
+      "statutory_authority": "IRC Title 26 Statutory Schedules",
+      "canonical_calculator_url": "https://profithelm.com/tools/section-280g-golden-parachute-excise-tax-safe-harbor-calculator/",
+      "headline_stat": "Executive with $550,000.00 five-year average W-2 base amount (3x safe harbor threshold = $1,650,000.00) receiving $2,100,000.00 in change-in-control parachute payments triggers $1,550,000.00 in excess parachute payments ($2,100,000 minus $550,000 base amount) and a 20% IRC Section 4999 excise tax of $310,000.00."
+    },
+    {
+      "id": "tp-bonus-depreciation-pct-2026",
+      "metric_label": "Bonus Depreciation Pct 2026",
+      "verified_value": "100%",
+      "statutory_authority": "P.L. 119-21 Section 70301 (amending 26 U.S.C. 168(k))",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "headline_stat": "Bonus Depreciation Pct 2026 is verified at 100% for 2026 under P.L. 119-21 Section 70301 (amending 26 U.S.C. 168(k))."
+    },
+    {
+      "id": "tp-oasdi-wage-base-2026",
+      "metric_label": "Oasdi Wage Base 2026",
+      "verified_value": "$184,500",
+      "statutory_authority": "SSA 2026 Social Security Contribution and Benefit Base",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "headline_stat": "Oasdi Wage Base 2026 is verified at $184,500 for 2026 under SSA 2026 Social Security Contribution and Benefit Base."
+    },
+    {
+      "id": "tp-qsbs-asset-ceiling-post-obbba",
+      "metric_label": "Qsbs Asset Ceiling Post Obbba",
+      "verified_value": "$75,000,000",
+      "statutory_authority": "P.L. 119-21 Section 70431 (amending 26 U.S.C. 1202(d)(1))",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "headline_stat": "Qsbs Asset Ceiling Post Obbba is verified at $75,000,000 for 2026 under P.L. 119-21 Section 70431 (amending 26 U.S.C. 1202(d)(1))."
+    },
+    {
+      "id": "tp-qsbs-exclusion-cap-post-obbba",
+      "metric_label": "Qsbs Exclusion Cap Post Obbba",
+      "verified_value": "$15,000,000",
+      "statutory_authority": "P.L. 119-21 Section 70431 (amending 26 U.S.C. 1202(b)(1))",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "headline_stat": "Qsbs Exclusion Cap Post Obbba is verified at $15,000,000 for 2026 under P.L. 119-21 Section 70431 (amending 26 U.S.C. 1202(b)(1))."
+    },
+    {
+      "id": "tp-section-179-cap-2026",
+      "metric_label": "Section 179 Cap 2026",
+      "verified_value": "$2,560,000",
+      "statutory_authority": "IRS Rev. Proc. 2025-32 Section 4.24",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "headline_stat": "Section 179 Cap 2026 is verified at $2,560,000 for 2026 under IRS Rev. Proc. 2025-32 Section 4.24."
+    },
+    {
+      "id": "tp-section-179-heavy-suv-cap-2026",
+      "metric_label": "Section 179 Heavy Suv Cap 2026",
+      "verified_value": "$32,000",
+      "statutory_authority": "IRS Rev. Proc. 2025-32 Section 4.24",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "headline_stat": "Section 179 Heavy Suv Cap 2026 is verified at $32,000 for 2026 under IRS Rev. Proc. 2025-32 Section 4.24."
+    },
+    {
+      "id": "tp-section-179-phaseout-2026",
+      "metric_label": "Section 179 Phaseout 2026",
+      "verified_value": "$4,090,000",
+      "statutory_authority": "IRS Rev. Proc. 2025-32 Section 4.24",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "headline_stat": "Section 179 Phaseout 2026 is verified at $4,090,000 for 2026 under IRS Rev. Proc. 2025-32 Section 4.24."
+    },
+    {
+      "id": "tp-section-199a-qbi-deduction-pct",
+      "metric_label": "Section 199A Qbi Deduction Pct",
+      "verified_value": "20%",
+      "statutory_authority": "P.L. 119-21 Section 70105 / 26 U.S.C. 199A(a)",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "headline_stat": "Section 199A Qbi Deduction Pct is verified at 20% for 2026 under P.L. 119-21 Section 70105 / 26 U.S.C. 199A(a)."
+    },
+    {
+      "id": "tp-section-41-asc-rate",
+      "metric_label": "Section 41 Asc Rate",
+      "verified_value": "14%",
+      "statutory_authority": "26 U.S.C. 41(c)(4)(A) (Alternative Simplified Credit)",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "headline_stat": "Section 41 Asc Rate is verified at 14% for 2026 under 26 U.S.C. 41(c)(4)(A) (Alternative Simplified Credit)."
+    },
+    {
+      "id": "tp-standard-deduction-2026-hoh",
+      "metric_label": "Standard Deduction 2026 Hoh",
+      "verified_value": "$24,150",
+      "statutory_authority": "IRS Rev. Proc. 2025-32 Section 4.14",
+      "canonical_calculator_url": "https://profithelm.com/benchmarks/",
+      "headline_stat": "Standard Deduction 2026 Hoh is verified at $24,150 for 2026 under IRS Rev. Proc. 2025-32 Section 4.14."
+    }
+  ]
+}

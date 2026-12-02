@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "profithelm-statutory-datasets"
+version = "1.0.0"
+description = "ProfitHelm deterministic 2026 statutory schedules, benchmarks, and read-only MCP server."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+"profithelm-mcp" = "mcp_server:main"
